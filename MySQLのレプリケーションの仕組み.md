@@ -46,3 +46,6 @@ Masterへのデータの変更処理（書き込み処理）から全てのSlave
 # 参考
 - https://gihyo.jp/dev/serial/01/MySQL-tuning-scale/0008
 - https://yakst.com/ja/posts/4457
+- https://yakst.com/ja/posts/1372
+- https://www.slideshare.net/yoku0825/mysql-86831302
+- https://www.slideshare.net/yoyamasaki/mysqlmysql
