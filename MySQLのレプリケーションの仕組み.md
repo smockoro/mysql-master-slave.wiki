@@ -45,3 +45,4 @@ Masterへのデータの変更処理（書き込み処理）から全てのSlave
 
 # 参考
 - https://gihyo.jp/dev/serial/01/MySQL-tuning-scale/0008
+- https://yakst.com/ja/posts/4457
